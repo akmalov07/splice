@@ -1,0 +1,35 @@
+footer {
+    background-color: #344346;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 30px;
+}
+
+.nav h3 {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: #A6A8AD;
+}
+
+
+.fot_list {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.fot_link {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: #A6A8AD;
+}
+
+
